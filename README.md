@@ -49,4 +49,3 @@ One-on-One Mathematics Tutor
 
 ---
 
-*Driven by curiosity, guided by logic, and motivated by real-world impact.*
